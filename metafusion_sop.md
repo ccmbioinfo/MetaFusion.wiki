@@ -17,6 +17,11 @@ Note that MetaFusion requires \~7G of RAM. By default, Docker assigns 2G
 of RAM to running containers, so this needs to be changed to 8G in
 Docker settings.
 
+Two sets of reference files are needed to run MetaFusion:
+
+1) [MetaFusion reference files](https://figshare.com/articles/dataset/Metafusion_reference_files/12855080) - Mandatory
+2) [FusionAnnotator reference files](https://figshare.com/articles/dataset/FusionAnnotator_required_files/12915455) - Optional, only required if using the "--fusion_annotator" flag
+
 You will need to change the \"date\" variable at the top of the
 following file to today\'s date, along with any desired tags 
 
