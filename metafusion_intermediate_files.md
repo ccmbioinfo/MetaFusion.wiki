@@ -41,22 +41,26 @@ final.cluster.CANCER_FUSIONS corresponding to FP calls from benchmarking
 calls. Note that these numbers may not exactly match the number of lines
 in the above TP and FP files.
 
-Table of all files
+
+
+Table of all files 
 ------------------
 
-  File name                                                                                                      Produced by                 Input into                            File format
-  -------------------------------------------------------------------------------------------------------------- --------------------------- ------------------------------------- -------------
-  \<dataset_name\>.cff.reformat                                                                                  Rename genes                Rename genes                          CFF
-  \<dataset_name\>.cff.reformat.renamed                                                                          Rename genes                Reannotate and categorize             CFF
-  \<dataset_name\>.cff.reformat.renamed.reann.NO_SEQ                                                             Reannotate and categorize   Merge entries                         CFF
-  \<dataset_name\>.cff.reformat.renamed.reann.NO_SEQ.cluster                                                     Merge entries               Custom filters, cis-SAGe filter       cluster
-  cis-sage.cluster                                                                                               cis-SAGe filter             NA                                    cluster
-  \<dataset_name\>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2                            Custom filters              Custom filters                        cluster
-  \<dataset_name\>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2.2.blck_filter              Custom filters              Custom filters                        cluster
-  \<dataset_name\>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2.2.blck_filter.ANC_filter   Custom filters              Custom filters                        cluster
-  final.cluster                                                                                                  Custom filters              FusionAnnotator, FusionBenchmarking   cluster
-  final.cluster.CANCER_FUSIONS                                                                                   FusionAnnotator             NA                                    cluster
-  final.cluster.CANCER_FUSIONS.TP, final.cluster.CANCER_FUSIONS.FP                                               FusionBenchmarking          NA                                    cluster
-  final.cluster.CANCER_FUSIONS.TP_FP_counts                                                                      FusionBenchmarking          NA                                    counts
+|File name     |Produced by      | Input into          |File format |
+| ----------- | ----------- | ----------- | ----------- |
+| <dataset_name>.cff.reformat   | Rename genes    | Rename genes       | CFF |
+| <dataset_name>.cff.reformat.renamed   | Rename genes | Reannotate and categorize | CFF |
+| <dataset_name>.cff.reformat.renamed.reann.NO_SEQ   | Reannotate and categorize   | Merge entries | CFF |
+|<dataset_name>.cff.reformat.renamed.reann.NO_SEQ.cluster|Merge entries|Custom filters, cis-SAGe filter| cluster |
+|cis-sage.cluster|cis-SAGe filter|NA|cluster |
+|<dataset_name>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2|Custom filters|Custom filters|cluster |
+|<dataset_name>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2.2.blck_filter|Custom filters|Custom filters|cluster |
+|<dataset_name>.cff.reformat.renamed.reann.NO_SEQ.cluster.RT_filter.callerfilter.2.2.blck_filter.ANC_filter|Custom filters|Custom filters|cluster |
+|final.cluster|Custom filters|FusionAnnotator, FusionBenchmarking|cluster |
+|final.cluster.CANCER_FUSIONS|FusionAnnotator|NA|cluster |
+|final.cluster.CANCER_FUSIONS.TP, final.cluster.CANCER_FUSIONS.FP|FusionBenchmarking|NA|cluster |
+|final.cluster.CANCER_FUSIONS.TP_FP_counts|FusionBenchmarking|NA|counts|
+
+
 
 [MetaFusion main page](metafusion)\
