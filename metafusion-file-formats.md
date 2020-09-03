@@ -124,4 +124,3 @@ callers)
 **fusion_IDs** Comma-separated list of unique fusion identifiers which
 correspond to separate calls in the annotated CFF file
 
-[MetaFusion main page](metafusion)\
