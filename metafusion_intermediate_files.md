@@ -62,5 +62,3 @@ Table of all files
 |final.cluster.CANCER_FUSIONS.TP_FP_counts|FusionBenchmarking|NA|counts|
 
 
-
-[MetaFusion main page](metafusion)\
