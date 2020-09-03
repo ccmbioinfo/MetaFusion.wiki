@@ -4,11 +4,9 @@ MetaFusion Docker tutorial
 Run MetaFusion on test data inside Docker container
 ---------------------------------------------------
 
-A working version of MetaFusion is found here on hpf:
+The code for MetaFusion is located here: `https://github.com/ccmbioinfo/MetaFusion`
 
-`/hpf/largeprojects/ccmbio/mapostolides/MetaFusion`
-
-This can be copied onto your local machine with the name \"MetaFusion\"
+This can be copied onto your local machine.
 
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
