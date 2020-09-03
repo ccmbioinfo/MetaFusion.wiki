@@ -38,8 +38,9 @@ You will now see the bash interpreter open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
 `cd MetaFusion/scripts`
-You can now run MetaFusion on the test dataset \"sim45_sim52\". Run the
-script as follows:
+You can now run MetaFusion on the test dataset \"sim45_sim52\". 
+
+Run the script as follows:
 
 `bash RUN_MetaFusion.Docker.sh`
 
@@ -131,4 +132,3 @@ Flags labelled \"Optional\" can be removed and MetaFusion will still
 work. The locations of files are specified in the test data run script
 \"RUN_MetaFusion.Docker.sh\".
 
-[MetaFusion main page](metafusion)\
