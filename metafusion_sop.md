@@ -19,9 +19,9 @@ Docker settings.
 
 Two sets of reference files are needed to run MetaFusion:
 
-1) [MetaFusion reference files](https://figshare.com/articles/dataset/Metafusion_reference_files/12855080) - Mandatory\
+1) [MetaFusion reference files](https://figshare.com/articles/dataset/Metafusion_reference_files/12855080) - **Mandatory**\
 `12855080.zip` must be unzipped, renamed to `reference_files` and placed at `/path/to/MetaFusion/reference_files`
-2) [FusionAnnotator reference files](https://figshare.com/articles/dataset/FusionAnnotator_required_files/12915455) - Optional, only required if using the `--fusion_annotator` flag\
+2) [FusionAnnotator reference files](https://figshare.com/articles/dataset/FusionAnnotator_required_files/12915455) - **Optional**, only required if using the `--fusion_annotator` flag\
 `12915455.zip` must be unzipped, renamed to `ctat_genome_lib_build_dir` and placed at `/path/to/MetaFusion/reference_files/ctat_genome_lib_build_dir`
 
 You will need to change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags 
