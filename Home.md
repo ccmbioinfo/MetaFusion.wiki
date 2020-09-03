@@ -1,4 +1,4 @@
-MetaFusion project page
+MetaFusion documentation
 =======================
 
 
