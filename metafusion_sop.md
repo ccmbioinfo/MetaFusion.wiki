@@ -6,22 +6,23 @@ Run MetaFusion on test data inside Docker container
 
 A working version of MetaFusion is found here on hpf:
 
-\<code\> /hpf/largeprojects/ccmbio/mapostolides/MetaFusion \</code\>
+`/hpf/largeprojects/ccmbio/mapostolides/MetaFusion`
 
 This can be copied onto your local machine with the name \"MetaFusion\"
 
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
 
-\<code\> docker pull mapostolides/testing123 \</code\>
+`docker pull mapostolides/testing123`
 
 Note that MetaFusion requires \~7G of RAM. By default, Docker assigns 2G
 of RAM to running containers, so this needs to be changed to 8G in
 Docker settings.
 
 You will need to change the \"date\" variable at the top of the
-following file to today\'s date, along with any desired tags \<code\>
-MetaFusion/scripts/RUN_MetaFusion.Docker.sh \</code\>
+following file to today\'s date, along with any desired tags 
+
+`MetaFusion/scripts/RUN_MetaFusion.Docker.sh`
 
 Note this \"RUN_MetaFusion.Docker.sh\" file must be edited on your local
 machine, as text editors are not available inside the running container.
@@ -38,12 +39,11 @@ machine to the directory \"/MetaFusion\" inside the running container
 You will now see the bash interpreter open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
-\<code\> cd MetaFusion/scripts \</code\>
-
+`cd MetaFusion/scripts`
 You can now run MetaFusion on the test dataset \"sim45_sim52\". Run the
 script as follows:
 
-\<code\> bash RUN_MetaFusion.Docker.sh \</code\>
+`bash RUN_MetaFusion.Docker.sh`
 
 You should now have a result file and a benchmarking counts file for the
 dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your
