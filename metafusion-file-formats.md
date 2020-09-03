@@ -8,7 +8,7 @@ input to MetaFusion. However, some fields are optional, and the value
 \"NA\" is an appropriate placeholder for unavailable data. CFF offers
 some flexibility with which information is required, and in what format.
 
-**M:** Mandatory, 
+**M:** Mandatory\
 **O:** Optional If an optional fields is not used, the value NA must be used unless otherwise specified
 
 CFF fields
@@ -57,7 +57,7 @@ not provided, use the value \"-1\".
 
 17\. **t_area2** (O): same as t_area1
 
-**Notes**:\
+**Notes**:
 - split_cnt and span_cnt are not used in MetaFusion\'s core
 functionality, but can be used to prioritize calls downstream
 
