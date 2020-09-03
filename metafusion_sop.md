@@ -86,7 +86,7 @@ Structure of MetaFusion command
 -------------------------------
 
 The calls to the MetaFusion.sh script from the top-level script
-\"RUN_MetaFusion.Docker.sh\" can be used as a template to generate run
+`RUN_MetaFusion.Docker.sh` can be used as a template to generate run
 scripts for your own data. Examples of how the below variables are
 defined can be found in the script \"RUN_MetaFusion.Docker.sh\"
 
