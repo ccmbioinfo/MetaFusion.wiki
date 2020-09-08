@@ -50,7 +50,7 @@ Run the script as follows:
 
 `bash RUN_MetaFusion.Docker.sh`
 
-You should now have a result file and a benchmarking counts file for the
+Running MetaFusion on this test data should take a few minutes. You should now have a result file and a benchmarking counts file for the
 dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your
 local machine.
 
