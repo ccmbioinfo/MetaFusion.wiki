@@ -8,13 +8,15 @@ The code for MetaFusion is located here: `https://github.com/ccmbioinfo/MetaFusi
 
 This can be copied onto your local machine.
 
+Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G.
+
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
 
 `docker pull mapostolides/testing123`
 
-Note that MetaFusion requires \~7G of RAM. By default, Docker assigns 2G
-of RAM to running containers, so this needs to be changed to 8G in
+Since MetaFusion requires \~7G of RAM and Docker assigns 2G
+of RAM to running containers by default, this needs to be changed to 8G in
 Docker settings.
 
 Two sets of reference files are needed to run MetaFusion:
