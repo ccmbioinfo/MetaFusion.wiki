@@ -13,7 +13,7 @@ Docker will need to be installed on one’s machine, and preferably the machine 
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
 
-`docker pull mapostolides/testing123`
+`docker pull mapostolides/metafusion`
 
 Since MetaFusion requires \~7G of RAM and Docker assigns 2G
 of RAM to running containers by default, this needs to be changed to 8G in
