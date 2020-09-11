@@ -8,8 +8,7 @@ We will use SRR1657561 as an example, because it is a relatively small SRA file 
 `$ nohup wget -c ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR165/SRR1657561/SRR1657561.sra`
 
 Note the formatting of the URL:\
-`ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/
-{SRR|ERR|DRR}/<first_6_characters_of_accession>/<accession>/<accession>.sra`
+`ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/{SRR|ERR|DRR}/<first_6_characters_of_accession>/<accession>/<accession>.sra`
 - nohup will generate a file called nohup.out, which tracks the progress of your download
 - The wget -c flag: Continue downloading a partially downloaded file
 
