@@ -40,7 +40,7 @@ The above command starts an interactive session inside the container,
 and mounts the volume `/absolute/path/to/MetaFusion` on your local
 machine to the directory `/MetaFusion` inside the running container
 
-You will now see the bash interpreter open inside the Docker container.
+You will now see the bash shell open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
 `cd MetaFusion/scripts`
