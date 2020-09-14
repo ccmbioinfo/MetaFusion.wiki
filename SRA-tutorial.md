@@ -9,9 +9,7 @@ You can download this file from SRA via the web interface.
 **<SRA has changed where it stores .sra files. ftp no longer works>**
 
 ## Converting .sra to .fastq
-Once you have downloaded the .sra file, you will need to use the sratoolkit module to convert the .sra file to a .fastq file.
-
-`$ module load sratoolkit`
+Once you have downloaded the .sra file, you will need to use the `sratoolkit` software to convert the .sra file to a .fastq file.
 
 Next, use the fastq-dump component of the sratoolkit to convert to fastq format:\
 `$ fastq-dump --outdir <outdir_name> --gzip --split-3 SRR1657561.sra`
