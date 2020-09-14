@@ -34,7 +34,7 @@ Note this `RUN_MetaFusion.Docker.sh` file must be edited on your local machine, 
 To start the Docker container which contains all of MetaFusion\'s
 installed dependencies, run the following command:
 
-    $ docker run -it --entrypoint /bin/bash -v /absolute/path/to/MetaFusion:/MetaFusion mapostolides/testing123:latest
+    $ docker run -it --entrypoint /bin/bash -v /absolute/path/to/MetaFusion:/MetaFusion mapostolides/metafusion:latest
 
 The above command starts an interactive session inside the container,
 and mounts the volume \"/absolute/path/to/MetaFusion\" on your local
