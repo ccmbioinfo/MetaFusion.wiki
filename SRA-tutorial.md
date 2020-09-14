@@ -4,6 +4,8 @@ This document details how to download sequence data from NCBI's Sequence Read Ar
 
 We will use SRR1657561 as an example, because it is a relatively small SRA file (~262M)
 
+You can download this file from SRA via the web interface.
+
 **<SRA has changed where it stores .sra files. ftp no longer works>**
 
 ## Converting .sra to .fastq
