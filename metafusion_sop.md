@@ -17,7 +17,7 @@ be pulled as follows:
 
 Since MetaFusion requires \~7G of RAM and Docker assigns 2G
 of RAM to running containers by default, this needs to be changed to 8G in
-Docker settings.
+Docker settings. If 8G of RAM is not specified, **the MetaFusion run will fail**
 
 Two sets of reference files are needed to run MetaFusion:
 
@@ -44,11 +44,12 @@ You will now see the bash shell open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
 `cd MetaFusion/scripts`
+
 You can now run MetaFusion on the test dataset \"sim45_sim52\". 
 
 Run the script as follows:
 
-`bash RUN_MetaFusion.Docker.sh`
+    bash RUN_MetaFusion.Docker.sh
 
 Running MetaFusion on this test data should take a few minutes. You should now have a result file and a benchmarking counts file for the
 dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your
