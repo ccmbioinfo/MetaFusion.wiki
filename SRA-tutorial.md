@@ -7,7 +7,7 @@ We will use SRR1657561 as an example, because it is a relatively small SRA file 
 **<SRA has changed where it stores .sra files. ftp no longer works>**
 
 ## Converting .sra to .fastq
-You will need to use the sratoolkit module to convert the .sra file to a .fastq file.
+Once you have downloaded the .sra file, you will need to use the sratoolkit module to convert the .sra file to a .fastq file.
 
 `$ module load sratoolkit`
 
