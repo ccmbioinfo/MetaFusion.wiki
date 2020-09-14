@@ -37,8 +37,8 @@ installed dependencies, run the following command:
     $ docker run -it --entrypoint /bin/bash -v /absolute/path/to/MetaFusion:/MetaFusion mapostolides/metafusion:latest
 
 The above command starts an interactive session inside the container,
-and mounts the volume \"/absolute/path/to/MetaFusion\" on your local
-machine to the directory \"/MetaFusion\" inside the running container
+and mounts the volume `/absolute/path/to/MetaFusion` on your local
+machine to the directory `/MetaFusion` inside the running container
 
 You will now see the bash interpreter open inside the Docker container.
 Go to the MetaFusion scripts directory:
