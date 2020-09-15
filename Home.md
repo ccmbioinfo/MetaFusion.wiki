@@ -8,5 +8,5 @@ MetaFusion documentation
 -   [Intermediate files: List of MetaFusion output and intermediate
     files and their meanings](metafusion_intermediate_files)
 -   [Benchmarking Toolkit](benchmarking_toolkit)
--   [Fastq files of test data](Benchmarking-dataset-fastq-files)
+-   [FASTQ files for benchmarking data](Benchmarking-dataset-fastq-files)
 -   [Downloading files from SRA tutorial](SRA-tutorial)
