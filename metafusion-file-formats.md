@@ -81,14 +81,14 @@ MetaFusion's final output format. Delimeter-separated lists are
 generated for fields such as sample, tool and breakpoint, which may
 differ among merged calls.
 
-Cluster file (reduced fields)
------------------------------
+Cluster file 
+-------------
 
     #gene1  gene2   chr1    breakpoint_1    chr2    breakpoint_2    max_split_cnt   max_span_cnt    sample_type disease tools   inferred_fusion_type    samples cancer_db_hits  fusion_IDs
     STX16-NPEPL1,STX16  RAE1,MIR5095    chr20   57234690|57234689|57227193|57227194|57227142|57227143   chr20   55929087|55929088   10  36  Tumor   VALIDATION  integrate,arriba,defuse,star_seqr   CodingFusion    BT474   FA_CancerSupp,CCLE  F00000007,F00000006,F00000005,F00000004,F00000003,F00000002,F00000001
 
-Cluster fields (reduced)
-------------------------
+Cluster fields 
+--------------
 
 **gene1** Head gene.
 
