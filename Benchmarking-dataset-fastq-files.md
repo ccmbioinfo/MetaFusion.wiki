@@ -27,6 +27,7 @@ SRR1657560      si-/Negtive control-Rep2_4899\
 SRR1657561      siCTCF-Rep2_4900\
 
 ## DREAM data (sim45, sim52)
+Please contact the authors for data access
 
 ## BEERS negative control
 Available on the JAFFA github wiki:
