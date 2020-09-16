@@ -9,4 +9,5 @@ MetaFusion documentation
     files and their meanings](metafusion_intermediate_files)
 -   [Benchmarking Toolkit](benchmarking_toolkit)
 -   [FASTQ files for benchmarking data](Benchmarking-dataset-fastq-files)
+-   [Installing without Docker](Installation-without-Docker)
 -   [Downloading files from SRA tutorial](SRA-tutorial)
