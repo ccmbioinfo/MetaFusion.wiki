@@ -1,4 +1,4 @@
-MetaFusion can also be installed with the following dependencies if desired. However, due to the complex interactions of many of these tools, using the provided Docker container is strongly recommended. Instructions to install and run using docker can be found here:\
+MetaFusion can also be installed with the following dependencies if desired. However, due to the complex interactions of many of these tools, using the provided Docker container is strongly recommended. Instructions to install and run using Docker can be found here:\
 [SOP: Instructions on how to run MetaFusion using a Docker image with installed dependencies](metafusion_sop)
 
 
