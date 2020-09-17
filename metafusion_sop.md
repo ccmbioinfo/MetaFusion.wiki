@@ -12,10 +12,11 @@ This can be copied onto your machine in the following way:
 
 `git clone https://github.com/ccmbioinfo/MetaFusion`
 
-Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, and unzip it and ensure the folder is named  `MetaFusion` on your local machine."
+This will create a folder named `MetaFusion` in the directory where the above command was executed.
 
+Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, and unzip it and ensure the folder is named  `MetaFusion` on your local machine (i.e. rename the unzipped folder `MetaFusion-master` to `MetaFusion`)
 
-Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G.
+Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
 
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
