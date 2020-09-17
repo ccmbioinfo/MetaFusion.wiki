@@ -1,6 +1,5 @@
 MetaFusion Docker tutorial
 ==========================
-One suggestion is about https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion_sop where at the beginning it says: "The code for MetaFusion is located here: https://github.com/ccmbioinfo/MetaFusion This can be copied onto your local machine." Maybe it should be stronger, more like instruction than a suggested possibility, e.g. "First, please download the code for MetaFusion as a zip file from  https://github.com/ccmbioinfo/MetaFusion  and unzip it. This should create a MetaFusion folder on your local machine."
 
 Run MetaFusion on test data inside Docker container
 ---------------------------------------------------
@@ -28,6 +27,8 @@ be pulled as follows:
 Since MetaFusion requires \~7G of RAM and Docker assigns 2G of RAM to running containers by default, this needs to be changed to 8G in
 Docker settings. If 8G of RAM is not specified, **the MetaFusion run will fail**. In particular, the `reann_cff_fusion.py` script will be killed, and subsequent steps will not work.
 
+### Step 3: Download reference annotation files and place at exactly correct path
+
 Two sets of reference files are needed to run MetaFusion:
 
 1) [MetaFusion reference files](https://figshare.com/articles/dataset/Metafusion_reference_files/12855080) - **Mandatory**\
@@ -35,8 +36,11 @@ Two sets of reference files are needed to run MetaFusion:
 2) [FusionAnnotator reference files](https://figshare.com/articles/dataset/FusionAnnotator_required_files/12915455) - **Optional**, only required if using the `--fusion_annotator` flag\
 `12915455.zip` must be unzipped, renamed to `ctat_genome_lib_build_dir` and placed at `/path/to/MetaFusion/reference_files/ctat_genome_lib_build_dir`
 
-You will need to change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags 
+### Step 4: Run MetaFusion on test data
 
+To ensure that MetaFusion has been properly downloaded and installed, MetaFusion should be run on the `DREAM` test data, which can be done as follows:
+
+You will need to change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags 
 
 Note this `RUN_MetaFusion.Docker.sh` file must be edited on your local machine, as text editors are not available inside the running container.
 
