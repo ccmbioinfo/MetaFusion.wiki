@@ -16,6 +16,8 @@ This will create a folder named `MetaFusion` in the directory where the above co
 
 Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, and unzip it and ensure the folder is named  `MetaFusion` on your local machine (i.e. rename the unzipped folder `MetaFusion-master` to `MetaFusion`)
 
+### Step 2: Download dependencies
+
 Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
 
 The docker image, which contains all of MetaFusion\'s dependencies, can
@@ -23,8 +25,7 @@ be pulled as follows:
 
 `docker pull mapostolides/metafusion`
 
-Since MetaFusion requires \~7G of RAM and Docker assigns 2G
-of RAM to running containers by default, this needs to be changed to 8G in
+Since MetaFusion requires \~7G of RAM and Docker assigns 2G of RAM to running containers by default, this needs to be changed to 8G in
 Docker settings. If 8G of RAM is not specified, **the MetaFusion run will fail**. In particular, the `reann_cff_fusion.py` script will be killed, and subsequent steps will not work.
 
 Two sets of reference files are needed to run MetaFusion:
