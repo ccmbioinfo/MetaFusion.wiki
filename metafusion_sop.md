@@ -1,12 +1,19 @@
 MetaFusion Docker tutorial
 ==========================
+One suggestion is about https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion_sop where at the beginning it says: "The code for MetaFusion is located here: https://github.com/ccmbioinfo/MetaFusion This can be copied onto your local machine." Maybe it should be stronger, more like instruction than a suggested possibility, e.g. "First, please download the code for MetaFusion as a zip file from  https://github.com/ccmbioinfo/MetaFusion  and unzip it. This should create a MetaFusion folder on your local machine."
 
 Run MetaFusion on test data inside Docker container
 ---------------------------------------------------
 
+### Step 1: Download the code:
 The code for MetaFusion is located here: `https://github.com/ccmbioinfo/MetaFusion`
 
-This can be copied onto your local machine.
+This can be copied onto your machine in the following way:
+
+`git clone https://github.com/ccmbioinfo/MetaFusion`
+
+Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, and unzip it and ensure the folder is named  `MetaFusion` on your local machine."
+
 
 Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G.
 
