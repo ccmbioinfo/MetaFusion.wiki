@@ -17,7 +17,9 @@ Alternatively, the code for MetaFusion can be downloaded as a zip file from  htt
 
 ### Step 2: Download dependencies
 
-Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
+Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. 
+
+Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
 
 The docker image, which contains all of MetaFusion\'s dependencies, can
 be pulled as follows:
