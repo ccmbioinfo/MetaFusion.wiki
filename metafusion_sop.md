@@ -29,7 +29,7 @@ be pulled as follows:
 Since MetaFusion requires \~7G of RAM and Docker assigns 2G of RAM to running containers by default, this needs to be changed to 8G in
 Docker settings. If 8G of RAM is not specified, **the MetaFusion run will fail**. In particular, the `reann_cff_fusion.py` script will be killed, and subsequent steps will not work.
 
-### Step 3: Download reference annotation files and place at exactly correct path
+### Step 3: Download reference annotation files and place at correct file path
 
 Two sets of reference files are needed to run MetaFusion:
 
