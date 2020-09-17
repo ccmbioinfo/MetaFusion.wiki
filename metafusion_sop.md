@@ -72,11 +72,11 @@ local machine.
 
 1\) Result file:
 
-    /path/to/MetaFusion/RUNS/SIM45.SIM52.benchmark.DATE/final.cluster
+    /path/to/MetaFusion/RUNS/SIM45.SIM52.benchmark.DATE/final.n2.cluster
 
 2\) benchmarking counts file:
 
-    /path/to/MetaFusion/RUNS/SIM45.SIM52.benchmark.DATE/final.cluster.TP_FP_counts
+    /path/to/MetaFusion/RUNS/SIM45.SIM52.benchmark.DATE/final.n2.cluster.TP_FP_counts
 
 If MetaFusion ran correctly, the counts file will have the following
 exact contents:
