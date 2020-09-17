@@ -68,9 +68,10 @@ Run the script as follows:
 
 Note that if the **Optional** FusionAnnotator files were not downloaded, the MetaFusion command must be modified to remove the `--fusion_annotator` flag, since those files are required to run FusionAnnotator
 
+### Step 5: Check result files
+
 Running MetaFusion on this test data should take a few minutes. You should now have a result file and a benchmarking counts file for the
-dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your
-local machine.
+dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your local machine.
 
 1\) Result file:
 
