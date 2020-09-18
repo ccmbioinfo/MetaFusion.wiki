@@ -17,12 +17,11 @@ Alternatively, the code for MetaFusion can be downloaded as a zip file from  htt
 
 ### Step 2: Download dependencies
 
-Docker will need to be installed on one’s machine, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. 
+Docker will need to be installed, and preferably the machine will have at least 10-12G of RAM, since MetaFusion requires 7G. 
 
 Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
 
-The docker image, which contains all of MetaFusion\'s dependencies, can
-be pulled as follows:
+The docker image, which contains all of MetaFusion\'s dependencies, can be pulled as follows:
 
 `docker pull mapostolides/metafusion`
 
@@ -42,20 +41,15 @@ Two sets of reference files are needed to run MetaFusion:
 
 To ensure that MetaFusion has been properly downloaded and installed, MetaFusion should be run on the `DREAM` test data, which can be done as follows:
 
-You will need to change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags 
+1) **Create a run tag**: Change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags. The `RUN_MetaFusion.Docker.sh` file must be edited on your local machine, as text editors are not available inside the running container.
 
-Note this `RUN_MetaFusion.Docker.sh` file must be edited on your local machine, as text editors are not available inside the running container.
-
-To start the Docker container which contains all of MetaFusion\'s
-installed dependencies, run the following command:
+2) **Start the container**: To start the Docker container which contains all of MetaFusion\'s installed dependencies, run the following command:
 
     $ docker run -it --entrypoint /bin/bash -v /absolute/path/to/MetaFusion:/MetaFusion mapostolides/metafusion:latest
 
-The above command starts an interactive session inside the container,
-and mounts the volume `/absolute/path/to/MetaFusion` on your local
-machine to the directory `/MetaFusion` inside the running container
+The above command starts an interactive session inside the container, and mounts the volume `/absolute/path/to/MetaFusion` on your local machine to the directory `/MetaFusion` inside the running container
 
-You will now see the bash shell open inside the Docker container.
+3) **Run MetaFusion**: You will now see the bash shell open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
 `cd MetaFusion/scripts`
@@ -69,7 +63,7 @@ NOTE: If the **Optional** FusionAnnotator files were not downloaded, the `--fusi
 ### Step 5: Check result files
 
 The above run should take a few minutes, after which you will have a result file and a benchmarking counts file for the
-dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory.
+dataset \"sim45_sim52\".
 
 1\) Result file:
 
@@ -101,10 +95,7 @@ datasets you want to run by removing the \"\#\" comment characters in
 Structure of MetaFusion command
 -------------------------------
 
-The calls to the MetaFusion.sh script from the top-level script
-`RUN_MetaFusion.Docker.sh` can be used as a template to generate run
-scripts for your own data. Examples of how the below variables are
-defined can be found in the script \"RUN_MetaFusion.Docker.sh\"
+The calls to the MetaFusion.sh script from the top-level script `RUN_MetaFusion.Docker.sh` can be used as a template to generate run scripts for your own data. Examples of how the below variables are defined can be found in the script \"RUN_MetaFusion.Docker.sh\"
 
 
     bash MetaFusion.sh --outdir $outdir \
