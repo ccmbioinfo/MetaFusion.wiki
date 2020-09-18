@@ -5,9 +5,8 @@ Run MetaFusion on test data inside Docker container
 ---------------------------------------------------
 
 ### Step 1: Download the code:
-The code for MetaFusion is located here: `https://github.com/ccmbioinfo/MetaFusion`
 
-This can be copied onto your machine in the following way:
+The code for MetaFusion can be copied onto your machine in the following way:
 ```
 git clone https://github.com/ccmbioinfo/MetaFusion
 ```
