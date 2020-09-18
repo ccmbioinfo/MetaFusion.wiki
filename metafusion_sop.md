@@ -8,9 +8,9 @@ Run MetaFusion on test data inside Docker container
 The code for MetaFusion is located here: `https://github.com/ccmbioinfo/MetaFusion`
 
 This can be copied onto your machine in the following way:
-
-`git clone https://github.com/ccmbioinfo/MetaFusion`
-
+```
+git clone https://github.com/ccmbioinfo/MetaFusion
+```
 This will create a folder named `MetaFusion` in the directory where the above command was executed.
 
 Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, unzip it and ensure the folder is named  `MetaFusion` (i.e. rename the unzipped folder `MetaFusion-master` to `MetaFusion`)
@@ -22,9 +22,9 @@ Docker will need to be installed, and preferably the machine will have at least 
 Alternatively, individual dependencies can be installed as outlined on the wiki page [Installing without Docker](Installation-without-Docker), although using the Docker image is strongly recommended.
 
 The docker image, which contains all of MetaFusion\'s dependencies, can be pulled as follows:
-
-`docker pull mapostolides/metafusion`
-
+```
+docker pull mapostolides/metafusion
+```
 Since MetaFusion requires \~7G of RAM and Docker assigns 2G of RAM to running containers by default, this needs to be changed to 8G in
 Docker settings. If 8G of RAM is not specified, **the MetaFusion run will fail**. In particular, the `reann_cff_fusion.py` script will be killed, and subsequent steps will not work.
 
@@ -44,16 +44,16 @@ To ensure that MetaFusion has been properly downloaded and installed, MetaFusion
 1) **Create a run tag**: Change the \"date\" variable at the top of the `MetaFusion/scripts/RUN_MetaFusion.Docker.sh` file to today\'s date, along with any desired tags. The `RUN_MetaFusion.Docker.sh` file must be edited on your local machine, as text editors are not available inside the running container.
 
 2) **Start the container**: To start the Docker container which contains all of MetaFusion\'s installed dependencies, run the following command:
-
+```
     $ docker run -it --entrypoint /bin/bash -v /absolute/path/to/MetaFusion:/MetaFusion mapostolides/metafusion:latest
-
+```
 The above command starts an interactive session inside the container, and mounts the volume `/absolute/path/to/MetaFusion` on your local machine to the directory `/MetaFusion` inside the running container
 
 3) **Run MetaFusion**: You will now see the bash shell open inside the Docker container.
 Go to the MetaFusion scripts directory:
-
-    `cd MetaFusion/scripts`
-
+```
+cd MetaFusion/scripts
+```
 You can now run MetaFusion on the test dataset \"sim45_sim52\" as follows: 
 
     bash RUN_MetaFusion.Docker.sh
