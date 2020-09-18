@@ -60,18 +60,16 @@ Go to the MetaFusion scripts directory:
 
 `cd MetaFusion/scripts`
 
-You can now run MetaFusion on the test dataset \"sim45_sim52\". 
-
-Run the script as follows:
+You can now run MetaFusion on the test dataset \"sim45_sim52\" as follows: 
 
     bash RUN_MetaFusion.Docker.sh
 
-Note that if the **Optional** FusionAnnotator files were not downloaded, the MetaFusion command must be modified to remove the `--fusion_annotator` flag, since those files are required to run FusionAnnotator
+NOTE: If the **Optional** FusionAnnotator files were not downloaded, the `--fusion_annotator` flag must be removed
 
 ### Step 5: Check result files
 
-Running MetaFusion on this test data should take a few minutes. You should now have a result file and a benchmarking counts file for the
-dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your local machine.
+The above run should take a few minutes, after which you will have a result file and a benchmarking counts file for the
+dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory.
 
 1\) Result file:
 
@@ -81,15 +79,12 @@ dataset \"sim45_sim52\" in the \"MetaFusion/RUNS\" directory on your local machi
 
     /path/to/MetaFusion/RUNS/SIM45.SIM52.benchmark.DATE/final.n2.cluster.TP_FP_counts
 
-If MetaFusion ran correctly, the counts file will have the following
-exact contents:
+The counts file will have the following contents:
 
     TP  FP  FN
     57  12  4
 
-This shows that MetaFusion detects 57/61 true positive, and has 12 false
-positives on the DREAM dataset, outperforming each of its individual
-constituent callers.
+This shows that MetaFusion detects 57/61 true positive, and has 12 false positives on the DREAM dataset, outperforming each of its individual constituent callers.
 
 If you want to run more of the test datasets, you can turn on the
 datasets you want to run by removing the \"\#\" comment characters in
