@@ -109,6 +109,8 @@ The calls to the MetaFusion.sh script from the top-level script `RUN_MetaFusion.
                      --recurrent_bedpe $recurrent_bedpe \
                      --scripts $fusiontools
 
+
+
 Below is an overview of MetaFusion\'s different flags:
 
 **\--outdir** : Output directory for a given dataset. Should have the
