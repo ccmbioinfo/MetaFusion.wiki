@@ -52,7 +52,7 @@ The above command starts an interactive session inside the container, and mounts
 3) **Run MetaFusion**: You will now see the bash shell open inside the Docker container.
 Go to the MetaFusion scripts directory:
 
-`cd MetaFusion/scripts`
+    `cd MetaFusion/scripts`
 
 You can now run MetaFusion on the test dataset \"sim45_sim52\" as follows: 
 
