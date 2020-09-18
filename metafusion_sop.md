@@ -13,7 +13,7 @@ This can be copied onto your machine in the following way:
 
 This will create a folder named `MetaFusion` in the directory where the above command was executed.
 
-Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, and unzip it and ensure the folder is named  `MetaFusion` on your local machine (i.e. rename the unzipped folder `MetaFusion-master` to `MetaFusion`)
+Alternatively, the code for MetaFusion can be downloaded as a zip file from  https://github.com/ccmbioinfo/MetaFusion. Once it is downloaded, unzip it and ensure the folder is named  `MetaFusion` (i.e. rename the unzipped folder `MetaFusion-master` to `MetaFusion`)
 
 ### Step 2: Download dependencies
 
