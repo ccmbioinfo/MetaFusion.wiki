@@ -11,10 +11,10 @@ singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /local/path
 
 Note that two bind mounds are being done:
 
-1) -B /home -B /absolute/path/to/MetaFusion\
+1) **-B /home -B /absolute/path/to/MetaFusion**\
 Binds the source code `MetaFusion` to `/home` inside the container
 
-2) -B /tmp -B /localhd/tmp \
+2) **-B /tmp -B /localhd/tmp** \
 Binds `/tmp` directory inside container to a local directory where temporary files can be written to (the `MetaFusion.simg` container is read-only)
 
 An example of a script which can be used to submit a job to a PBS cluster is as follows:
