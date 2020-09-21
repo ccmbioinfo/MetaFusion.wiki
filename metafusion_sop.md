@@ -60,7 +60,8 @@ You can now run MetaFusion on the test dataset \"sim45_sim52\" as follows:
 NOTE: If the **Optional** FusionAnnotator files were not downloaded, the `--fusion_annotator` flag must be removed
 
 ### Step 4- Singularity: Run MetaFusion using Singularity
-For those who have HPC systems which don't support docker, a singularity container is also available: 
+For those who have HPC systems which don't support Docker, a singularity container is also available: 
+[Singularity](Singularity)
 
 ### Step 5: Check result files
 
