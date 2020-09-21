@@ -3,6 +3,9 @@
 For those using an HPC environment which does not support Docker, the singularity image can be downloaded from the following link:
 https://figshare.com/articles/software/Singularity_image/12985949
 
+The `topdir` variable must be modified in the script `RUN_MetaFusion.Singularity.sh` to specify where the MetaFusion source code was downloaded
+
+
 Once downloaded, the MetaFusion test data can be run in the following way:
 
 ```
