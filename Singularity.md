@@ -1,6 +1,6 @@
 # Running MetaFusion using Singularity image
 
-For those using an hpc environment which does not support Docker, the singularity image can be downloaded from the following link:
+For those using an HPC environment which does not support Docker, the singularity image can be downloaded from the following link:
 https://figshare.com/articles/software/Singularity_image/12985949
 
 Once downloaded, the MetaFusion test data can be run in the following way:
