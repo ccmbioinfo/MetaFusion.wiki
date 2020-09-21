@@ -2,8 +2,7 @@ MetaFusion documentation
 =======================
 
 
--   [SOP: Instructions on how to run MetaFusion using a Docker image
-    with installed dependencies](metafusion_sop)
+-   [SOP: Instructions on how to run MetaFusion](metafusion_sop)
 -   [CFF and cluster file formats](metafusion-file-formats)
 -   [Intermediate files: List of MetaFusion output and intermediate
     files and their meanings](metafusion_intermediate_files)
