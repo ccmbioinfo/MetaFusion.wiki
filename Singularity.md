@@ -6,8 +6,16 @@ https://figshare.com/articles/software/Singularity_image/12985949
 Once downloaded, the MetaFusion test data can be run in the following way:
 
 ```
-singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /localhd/tmp  /absolute/path/to/MetaFusion.simg bash RUN_MetaFusion.Singularity.sh
+singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /local/path/to/tmp  /absolute/path/to/MetaFusion.simg bash RUN_MetaFusion.Singularity.sh
 ```
+
+Note that two bind mounds are being done:
+
+1) -B /home -B /absolute/path/to/MetaFusion\
+Binds the source code `MetaFusion` to `/home` inside the container
+
+2) -B /tmp -B /localhd/tmp \
+Binds `/tmp` directory inside container to a local directory where temporary files can be written to (the `MetaFusion.simg` container is read-only)
 
 An example of a script which can be used to submit a job to a PBS cluster is as follows:
 
@@ -23,6 +31,6 @@ An example of a script which can be used to submit a job to a PBS cluster is as 
 
 module load Singularity
 cd /absolute/path/to/MetaFusion/MetaFusion/scripts
-singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /localhd/tmp  ../MetaFusion.simg bash RUN_MetaFusion.Singularity.sh
+singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /local/path/to/tmp  /absolute/path/to/MetaFusion.simg bash RUN_MetaFusion.Singularity.sh
 
 ```
