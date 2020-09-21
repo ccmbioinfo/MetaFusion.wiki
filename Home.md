@@ -3,6 +3,7 @@ MetaFusion documentation
 
 
 -   [SOP: Instructions on how to run MetaFusion](metafusion_sop)
+-   [Singularity](Singularity)
 -   [CFF and cluster file formats](metafusion-file-formats)
 -   [Intermediate files: List of MetaFusion output and intermediate
     files and their meanings](metafusion_intermediate_files)
