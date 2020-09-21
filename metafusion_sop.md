@@ -36,7 +36,7 @@ Two sets of reference files are needed to run MetaFusion:
 2) [FusionAnnotator reference files](https://figshare.com/articles/dataset/FusionAnnotator_required_files/12915455) - **Optional**, only required if using the `--fusion_annotator` flag\
 `12915455.zip` must be unzipped, renamed to `ctat_genome_lib_build_dir` and placed at `/path/to/MetaFusion/reference_files/ctat_genome_lib_build_dir`
 
-### Step 4: Run MetaFusion on test data
+### Step 4- Docker: Run MetaFusion using Docker
 
 To ensure that MetaFusion has been properly downloaded and installed, MetaFusion should be run on the `DREAM` test data, which can be done as follows:
 
@@ -58,6 +58,9 @@ You can now run MetaFusion on the test dataset \"sim45_sim52\" as follows:
     bash RUN_MetaFusion.Docker.sh
 
 NOTE: If the **Optional** FusionAnnotator files were not downloaded, the `--fusion_annotator` flag must be removed
+
+### Step 4- Singularity: Run MetaFusion using Singularity
+For those who have HPC systems which don't support docker, a singularity container is also available: 
 
 ### Step 5: Check result files
 
