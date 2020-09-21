@@ -28,8 +28,8 @@ SRR1657560      si-/Negtive control-Rep2_4899\
 SRR1657561      siCTCF-Rep2_4900\
 
 ## DREAM data (sim45, sim52)
-sim45: https://figshare.com/articles/dataset/FASTQ_DREAM_SMC-RNA_Challenge_smc_rna_sim45/12954488
-sim52 FASTQs are too large to store on figshare. Please contact the authors for sim52 data access. Alternatively, sim45 can be used alone, and the truth set for the DREAM data can be subsetted accordingly.
+**sim45:** https://figshare.com/articles/dataset/FASTQ_DREAM_SMC-RNA_Challenge_smc_rna_sim45/12954488  
+**sim52:** FASTQs are too large to store on figshare. Please contact the authors for sim52 data access. Alternatively, sim45 can be used alone, and the truth set for the DREAM data can be subsetted accordingly.
 
 ## BEERS negative control
 Available on the JAFFA github wiki:
