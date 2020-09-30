@@ -41,8 +41,7 @@ NA/Tumor/Normal
 
 11\. **tool**: fusion caller name (e.g. defuse, fusionmap, etc). If
 deFuse is the caller, the exact string \"defuse\" must be used (and not,
-for example \"deFuse\"), since MetaFusion has special handling of defuse
-strand information.
+for example, \"deFuse\"), since MetaFusion has special handling of defuse.
 
 12\. **split_cnt** (O): Junction-crossing reads. If not provided, use
 the value \"-1\".
