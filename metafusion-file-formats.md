@@ -32,7 +32,7 @@ if caller provides this instead of breakpoint
 
 7\. **library** (O): Can take on one of these values: NA/DNA/RNA
 
-8\. **sample_name** (M): Name of the sample
+8\. **sample_name** (M): Name of the sample (e.g. S1, sample1, BT474)
 
 9\. **sample_type** (O): Can take on one of these values:
 NA/Tumor/Normal
