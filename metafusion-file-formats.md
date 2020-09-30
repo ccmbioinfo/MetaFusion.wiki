@@ -9,7 +9,8 @@ input to MetaFusion. However, some fields are optional, and the value
 some flexibility with which information is required, and in what format.
 
 **M:** Mandatory\
-**O:** Optional If an optional fields is not used, the value NA must be used unless otherwise specified
+**O:** Optional\.  
+NOTE: If an optional field is not used, the value NA must be used unless otherwise specified
 
 CFF fields
 ----------
