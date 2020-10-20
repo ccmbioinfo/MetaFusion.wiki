@@ -15,7 +15,7 @@ singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /local/path
 Note that two bind mounds are being done:
 
 1) **-B /home -B /absolute/path/to/MetaFusion**\
-Binds the source code `MetaFusion` to `/home` inside the container
+Makes the source code `MetaFusion` available inside the container
 
 2) **-B /tmp -B /localhd/tmp** \
 Binds `/tmp` directory inside container to a local directory where temporary files can be written to (the `MetaFusion.simg` container is read-only)
