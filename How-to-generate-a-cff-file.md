@@ -1,5 +1,15 @@
 In this section, the process for going from raw caller output files to CFF is detailed. 
 
-The script located at `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh` can be used to convert fusion result files to CFF (provided the format is supported in the script `/MetaFusion/scripts/convert_fusion_results_to_cff.py`.
+The script located at `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh` can be used to convert fusion result files to CFF (provided the format is supported in the script `/MetaFusion/scripts/convert_fusion_results_to_cff.py` ). Instructions on the required input data is provided in the script `RUN_convert_fusion_results_to_cff.MetaFusion.sh`, where users can specify values and directory paths. 
+
+One important note is that the directory structure of the caller output files must be exactly correct. Since naming and directory depth of output files can vary between callers due to input parameters specified by the user, it is not sufficient to simply provide the caller output directory. Instead, an exactly correct directory structure must be used.
+
+### BRCA dataset example
+If the dataset we are converting is called "BRCA", and we are converting the results of `star_fusion` and `star_seqr` from samples `BT474` and `KPL4`, our directory structure would look as follows:
+
+                      BRCA
+         star_fusion                  star_seqr
+      BT474        KPL4           BT474        KPL4    
+ output.tsv        output.tsv    output.tsv      output.tsv
 
 If desired, any caller may be supported in script `convert_fusion_results_to_cff.py` , provided the user has some python background. Since new callers continue to be released, and each caller has its own unique output file format, it is beyond the scope of this tool to support all of them. Modest scripting experience is sufficient to convert most files to CFF. 
