@@ -14,4 +14,7 @@ If the dataset we are converting is called "BRCA", and we are converting the res
     |--BT474           KPL4--|           |--BT474         KPL4--|    
  output.tsv.            output.tsv     output.tsv           output.tsv
 ```
+An example directory structure which can be used as a test run to get the script working can be found here:
+`/MetaFusion/test_data/caller_output_files/BRCA`
+
 If desired, any caller may be supported in script `convert_fusion_results_to_cff.py` , provided the user has some python background. Alternatively, the user may write their own script or use an Excel spreadsheet to generate [CFF file format](metafusion-file-formats) correctly. Since new callers continue to be released, and each caller has its own unique output file format, it is beyond the scope of this tool to support all of them. Modest scripting experience is sufficient to convert most files to CFF. 
