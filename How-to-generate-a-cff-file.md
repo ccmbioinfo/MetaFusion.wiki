@@ -1,6 +1,8 @@
 In this section, the process for going from raw caller output files to CFF is detailed. 
 
-The script located at `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh` can be used to convert fusion result files to CFF (provided the caller is supported in the script `/MetaFusion/scripts/convert_fusion_results_to_cff.py` ). 
+Two scripts are referenced in this section:  
+1) `/MetaFusion/scripts/convert_fusion_results_to_cff.py`: a python script which contains the code to generate CFF files from caller output files
+2) `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh`: Wrapper script which runs script `convert_fusion_results_to_cff.py` for an entier dataset and set of callers
 
 Instructions on the required input data is provided in the script `RUN_convert_fusion_results_to_cff.MetaFusion.sh`, where users can specify values and directory paths. The same MetaFusion docker image or installation can be used to run `RUN_convert_fusion_results_to_cff.MetaFusion.sh`
 
