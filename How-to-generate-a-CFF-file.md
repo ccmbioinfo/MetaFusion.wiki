@@ -2,7 +2,7 @@ In this section, the process for going from raw caller output files to CFF is de
 
 Two scripts are referenced in this section:  
 1) `/MetaFusion/scripts/convert_fusion_results_to_cff.py`: a python script which contains the code to generate CFF files from caller output files
-2) `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh`: Wrapper script which runs script `convert_fusion_results_to_cff.py` for an entier dataset and set of callers
+2) `/MetaFusion/scripts/RUN_convert_fusion_results_to_cff.MetaFusion.sh`: Wrapper script which runs script `convert_fusion_results_to_cff.py` for an entire dataset and set of callers
 
 Instructions on the required input data is provided in the script `RUN_convert_fusion_results_to_cff.MetaFusion.sh`, where users can specify values and directory paths. The same MetaFusion docker image or installation can be used to run `RUN_convert_fusion_results_to_cff.MetaFusion.sh`
 
@@ -14,7 +14,7 @@ If the dataset we are converting is called "BRCA", and we are converting the res
                |----------BRCA----------------------|
        |--star_fusion--|                       |-star_seqr-|
     |--BT474           KPL4--|           |--BT474         KPL4--|    
- output.tsv.            output.tsv     output.tsv           output.tsv
+ output.tsv             output.tsv     output.tsv           output.tsv
 ```
 An example directory structure which can be used as a test run to get the script working can be found here:
 `/MetaFusion/test_data/caller_output_files/BRCA`
