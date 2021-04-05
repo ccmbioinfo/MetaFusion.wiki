@@ -11,14 +11,13 @@ Once downloaded, the MetaFusion test data can be run in the following way:
 ```
 singularity exec -B /home -B /absolute/path/to/MetaFusion -B /tmp -B /local/path/to/tmp  /absolute/path/to/MetaFusion.simg bash RUN_MetaFusion.Singularity.sh
 ```
+Note the reasons for the following bind mounts:
 
-Note that two bind mounds are being done:
-
-1) **-B /home -B /absolute/path/to/MetaFusion**\
+1) **-B /absolute/path/to/MetaFusion**\
 Makes the source code `MetaFusion` available inside the container
 
 2) **-B /tmp -B /localhd/tmp** \
-Binds `/tmp` directory inside container to a local directory where temporary files can be written to (the `MetaFusion.simg` container is read-only)
+Binds temporary directories where temporary files can be written to (the `MetaFusion.simg` container is read-only)
 
 An example of a script which can be used to submit a job to a PBS cluster is as follows:
 
