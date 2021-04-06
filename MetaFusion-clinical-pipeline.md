@@ -44,7 +44,15 @@ callers)
 
 **strand1** The strand of the head gene
 
-**strand1** The strand of the head gene
+**strand2** The strand of the tail gene
+
+**clinical_samples** Previous samples in which this fusion is found, from the *clinical_fusions* database table
+
+**num_clinical_samples** The number of previous samples in which this fusion is found, from the *clinical_fusions* database table
+
+**prev_samples** Previous samples in which this fusion is found, from the *historical_fusions* database table
+
+**num_prev_samples** The number of previous samples in which this fusion is found, from the *historical_fusions* database table
 
 **sample_type** (Tumor/Normal)
 
