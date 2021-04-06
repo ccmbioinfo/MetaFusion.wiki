@@ -54,12 +54,29 @@ callers)
 
 **num_prev_samples** The number of previous samples in which this fusion is found, from the *historical_fusions* database table
 
+**junction_sequence** The junction sequence surrounding the breakpoint, extracted from reference using MetaFusion's breakpoints
+
+**domains_kept_gene1** PFAM protein domains upstream of the breakpoint of gene1, which are kept in the chimeric RNA
+
+**domains_removed_gene1** PFAM protein domains downstream of the breakpoint of gene1, which are not present in the chimeric RNA
+
+**domains_kept_gene2** PFAM protein domains downstream of the breakpoint of gene2, which are kept in the chimeric RNA
+
+**domains_removed_gene2** PFAM protein domains upstream of the breakpoint of gene2, which are not present in the chimeric RNA
+
+**gene1_on_bnd** Specifies whether the breakpoint of gene1 is exactly on an exon-intron boundary
+
+**gene1_close_to_bnd** Specifies whether the breakpoint of gene1 is close to an exon-intron boundary
+
+**gene2_on_bnd** Specifies whether the breakpoint of gene2 is exactly on an exon-intron boundary
+
+**gene2_close_to_bnd** Specifies whether the breakpoint of gene2 is close to an exon-intron boundary
+
+**exon1** The IGV coordinates of the exon immediately upstream of breakpoint_1, or which the breakpoint is within
+
+**exon2** The IGV coordinates of the exon immediately downstream of breakpoint_2, or which the breakpoint is within
+
 **sample_type** (Tumor/Normal)
-
-
-
-
-
 
 **fusion_IDs** Comma-separated list of unique fusion identifiers which
 correspond to separate calls in the annotated CFF file
