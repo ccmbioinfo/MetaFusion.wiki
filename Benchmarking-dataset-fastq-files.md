@@ -14,7 +14,7 @@ https://github.com/fusiontranscripts/FusionBenchmarking/wiki
 
 ## BRCA real dataset (cell lines)
 Fastq files for the 4 BRCA cell lines BT474, KPL4, MCF7, and SKBR3 are available here:
-https://data.broadinstitute.org/Trinity/CTAT_FUSIONTRANS_BENCHMARKING/on_cancer_cell_lines/samples/
+https://data.broadinstitute.org/Trinity/CTAT_FUSIONTRANS_BENCHMARKING/on_cancer_cell_lines/reads/
 
 ## Melanoma and CML data
 SRR018259, SRR018260, SRR018261, SRR018265, SRR018266, SRR018267, SRR018268, SRR018269
