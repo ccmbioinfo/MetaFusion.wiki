@@ -7,10 +7,12 @@ provide. The number of fields must be consistent for CFF to work as
 input to MetaFusion. However, some fields are optional, and the value
 \"NA\" is an appropriate placeholder for unavailable data. CFF offers
 some flexibility with which information is required, and in what format.
+Fields are tab-delimited, and values may not contain tabs.
 
 **M:** Mandatory\
-**O:** Optional\.  
-NOTE: If an optional field is not used, the value NA must be used unless otherwise specified
+**O:** Optional; the value NA may be used.
+
+**_Note 2: Ideally, the header should be omitted from the file._**
 
 CFF fields
 ----------
@@ -37,7 +39,7 @@ if caller provides this instead of breakpoint
 9\. **sample_type** (O): Can take on one of these values:
 NA/Tumor/Normal
 
-10\. **disease**: Name of diesase (e.g. BRCA )
+10\. **disease**: Name of diesase (e.g. BRCA)
 
 11\. **tool**: fusion caller name (e.g. defuse, fusionmap, etc). If
 deFuse is the caller, the exact string \"defuse\" must be used (and not,
