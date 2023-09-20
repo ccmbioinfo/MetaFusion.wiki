@@ -12,10 +12,46 @@ Docker image can be downloaded as follows:
 docker pull mapostolides/metafusion:readxl_writexl
 ```
 
+## Database File
+
+The database **historical_fusions.db** is a database containing 3 tables: **historical_fusions**, **clinical_fusions**, and **false_positives**.
+
+- **Historical Fusion Table**: Updated automatically when metafusion is run. Serves as a record of all calls made by callers, before filtration. It never changes, so once a record is entered, it is permanent. Used to annotate new calls with "seen before in these samples."
+
+- **Clinical Fusions Table**: A manually updated table containing fusions deemed to be clinically relevant **after** looking at metafusion results. Serves as a record of all clinically relevant calls, used to annotate new calls with "previously deemed to be clinically relevant in these samples."
+
+- **False Positives Table**: A manually curated false positive list. Fusions that match based on gene name are removed from this list. Breakpoints are not considered. Fusions which have features suggesting they might be false positives can be added to this table, which will allow them to be removed from all future runs.
 
 
-MetaFusion.clinical output file column descriptions
---------------
+## Viewing false_positives, clinical_fusions, and historical_fusions database tables
+
+To view the contents of these tables, the following script should be copied to your PWD (working directory) and run:
+
+`~/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
+
+There are several settings which need to be specified in this script, and you will need to edit (your version) of this script to choose the settings you want. You can select the "view" operation, and the table you are interested in, and an Excel spreadsheet will be generated showing you the contents of the table.
+
+For the historical_fusions table, "view" is the only permitted operation, since it is updated automatically when MetaFusion.clinical is run. Two files are generated for this table:
+
+- `historical_fusions.view.2021-04-22.10:08:09.xlsx`
+- `samples_run_so_far.2021-04-22.10:08:09.xlsx`
+
+For the false_positives table, the following file will be produced:
+
+- `false_positives.view.2021-04-22.09:52:56.xlsx`
+
+For the clinical_fusions table, the following file will be produced:
+
+- `clinical_fusions.view.2021-04-22.09:50:34.xlsx`
+
+
+## Final Output File
+
+- The final MetaFusion.clinical output file is:
+  - `final.n2.cluster.xlsx`
+
+## MetaFusion.clinical output file column descriptions
+
 
 **gene1** Head gene.
 
