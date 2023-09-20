@@ -47,20 +47,20 @@ For the clinical_fusions table, the following file will be produced:
 
 ABC
 
-## Updating False Positives and Clinical Fusions Database Tables (DANGER ZONE)
+## Updating False Positives and Clinical Fusions Database Tables
 
 In order to improve MetaFusion’s usefulness, the **clinical_fusions** and **false_positives** database tables should be updated as new samples are run. The script to do this needs to be run on HPF and can be found here:
 
-`/hpf/largeprojects/ccmbio/mapostolides/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
+`~/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
 
 A copy of this script should be made in your own directory so you can write to it. This script takes 4 arguments, which are specified inside the file:
 
 ```
 # Absolute path to database
-database=/hpf/path/to/historical_fusions.db
+database=/absolute/path/to/historical_fusions.db
 
 # Absolute path to Excel spreadsheet with selected calls
-excel=/hpf/path/to/final.n2.cluster.CLIN.xlsx
+excel=/absolute/path/to/final.n2.cluster.CLIN.xlsx
 
 # Operation "add"
 operation=add
