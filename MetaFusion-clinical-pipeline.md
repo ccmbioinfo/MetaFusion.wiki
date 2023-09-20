@@ -45,6 +45,48 @@ For the clinical_fusions table, the following file will be produced:
 - `clinical_fusions.view.2021-04-22.09:50:34.xlsx`
 
 
+ABC
+
+## Updating False Positives and Clinical Fusions Database Tables (DANGER ZONE)
+
+In order to improve MetaFusion’s usefulness, the **clinical_fusions** and **false_positives** database tables should be updated as new samples are run. The script to do this needs to be run on HPF and can be found here:
+
+`/hpf/largeprojects/ccmbio/mapostolides/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
+
+A copy of this script should be made in your own directory so you can write to it. This script takes 4 arguments, which are specified inside the file:
+
+```
+# Absolute path to database
+database=/hpf/path/to/historical_fusions.db
+
+# Absolute path to Excel spreadsheet with selected calls
+excel=/hpf/path/to/final.n2.cluster.CLIN.xlsx
+
+# Operation "add"
+operation=add
+
+# Table to update "clinical_fusions" or "false_positives"
+table=clinical_fusions
+```
+
+The above script has the following variables that need to be set:
+
+- **historical_fusions.db**: the database, with an absolute path
+- **final.n2.cluster.CLIN.xlsx**: The Excel spreadsheet containing a subset of MetaFusion’s output, which you have decided are clinically relevant fusions. Ideally, one should make a copy of the “final.n2.cluster.xlsx” spreadsheet provided by MetaFusion and delete the rows.
+
+When using this script, one should be inside a chosen directory where an Excel spreadsheet containing the contents of the **clinical_fusions** or **false_positives** table will be generated specifying the date and time, as follows:
+
+- `clinical_fusions.2021-03-22.15:55:01.xlsx`
+- `clinical_fusions.updated.2021-03-22.15:55:01.xlsx`
+
+One can then open the above spreadsheets to compare the original and updated tables to confirm that the desired fusions have been added correctly.
+
+**Notes**:
+
+- The Excel spreadsheet must be a subset of MetaFusion output. This is the only compatible format.
+- The rows that are to be removed by deleting the entire row, and not just the text within that row. There should be no blank rows between calls.
+
+
 ## Final Output File
 
 - The final MetaFusion.clinical output file is:
