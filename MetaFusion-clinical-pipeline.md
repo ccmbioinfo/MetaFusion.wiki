@@ -1,8 +1,6 @@
 MetaFusion.clinical
 =================================
 
-
-
 MetaFusion.clinical output file column descriptions
 --------------
 
@@ -80,3 +78,16 @@ callers)
 
 **fusion_IDs** Comma-separated list of unique fusion identifiers which
 correspond to separate calls in the annotated CFF file
+
+# Singularity and Docker images
+
+Singularity image can be downloaded from the following link:
+<insert_link>
+
+Docker image can be downloaded as follows:
+
+```
+docker pull mapostolides/metafusion:readxl_writexl
+```
+
+
