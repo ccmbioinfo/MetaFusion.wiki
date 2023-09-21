@@ -1,11 +1,14 @@
 MetaFusion.clinical
 =================================
 
-# Clinical implementation
+# Table of Contents
+1. [Clinical implementation features](#clinical-implementation-features)
+
+## Clinical implementation features
 
 The clinical implementation of MetaFusion adds more features and modifies MetaFusion slightly to be more suitable for clinical use. The additional features are as follows:
 
-* clustering by breakpoints alone instead of by both gene name and breakpoing
+* clustering by breakpoints alone instead of by both gene name and breakpoint
 * selection of a single harmonized breakpoint from among all callers
 * An SQLite database to track historical calls, clinically relevant calls, and false positives
 * Annotation of calls with previous patient occurrence
@@ -15,8 +18,8 @@ The clinical implementation of MetaFusion adds more features and modifies MetaFu
 
 # Singularity and Docker images
 
-Singularity image can be downloaded from the following link:
-<insert_link>
+Singularity image can be downloaded from the following link:  
+https://figshare.com/articles/software/MetaFusion_clinical_simg/14454342
 
 Docker image can be downloaded as follows:
 
@@ -28,11 +31,11 @@ docker pull mapostolides/metafusion:readxl_writexl
 
 The database **historical_fusions.db** is a database containing 3 tables: **historical_fusions**, **clinical_fusions**, and **false_positives**.
 
-- **Historical Fusion Table**: Updated automatically when MetaFusion is run. Serves as a record of all calls made by callers, before filtration. It never changes, so once a record is entered, it is permanent. Used to annotate new calls with "seen before in these samples."
+- **Historical Fusion Table**: Updated automatically when MetaFusion is run. A record of all calls made by callers, before filtration. Used to annotate new calls with calls seen before. Can be used to inform curation of the **clinical_fusions**, and **false_positives** tables, allowing for identification of clinically relevant fusions and false positives based on recurrence.
 
-- **Clinical Fusions Table**: A manually updated table containing fusions deemed to be clinically relevant **after** looking at metafusion results. Serves as a record of all clinically relevant calls, used to annotate new calls with "previously deemed to be clinically relevant in these samples."
+- **Clinical Fusions Table**: A manually updated table containing clinically relevant fusions. Serves as a record of all previously seen clinically relevant calls, and used to annotate new calls with calls those seen before.
 
-- **False Positives Table**: A manually curated false positive list. Fusions that match based on gene name are removed from this list. Breakpoints are not considered. Fusions which have features suggesting they might be false positives can be added to this table, which will allow them to be removed from all future runs.
+- **False Positives Table**: A manually curated false positive list. Calls in current run that match based on gene name are removed from MetaFusion's final output. Breakpoints are not considered. 
 
 
 ## Viewing false_positives, clinical_fusions, and historical_fusions database tables
