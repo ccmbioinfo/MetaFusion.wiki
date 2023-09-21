@@ -3,7 +3,7 @@
 
 # Clinical implementation features
 
-The clinical implementation of MetaFusion adds more features and modifies MetaFusion slightly to be more suitable for clinical use. The additional features are as follows:
+The clinical implementation of MetaFusion adds features and modifies MetaFusion to be suitable for clinical use:
 
 * clustering by breakpoints alone instead of by both gene name and breakpoint
 * selection of a single harmonized breakpoint from among all callers
