@@ -5,8 +5,13 @@ MetaFusion.clinical
 
 The clinical implementation of MetaFusion adds more features and modifies MetaFusion slightly to be more suitable for clinical use. The additional features are as follows:
 
-* clustering by breakpoints and selection of a single breakpoing
-* 
+* clustering by breakpoints alone instead of by both gene name and breakpoing
+* selection of a single harmonized breakpoint from among all callers
+* An SQLite database to track historical calls, clinically relevant calls, and false positives
+* Annotation of calls with previous patient occurrence
+* PFAM functional domains (both retained and removed)
+* Junction sequence (based on harmonized breakpoints)
+* Manual curation of clinically relevant calls, and false positives to allow for continued improvement of the tool
 
 # Singularity and Docker images
 
@@ -23,7 +28,7 @@ docker pull mapostolides/metafusion:readxl_writexl
 
 The database **historical_fusions.db** is a database containing 3 tables: **historical_fusions**, **clinical_fusions**, and **false_positives**.
 
-- **Historical Fusion Table**: Updated automatically when metafusion is run. Serves as a record of all calls made by callers, before filtration. It never changes, so once a record is entered, it is permanent. Used to annotate new calls with "seen before in these samples."
+- **Historical Fusion Table**: Updated automatically when MetaFusion is run. Serves as a record of all calls made by callers, before filtration. It never changes, so once a record is entered, it is permanent. Used to annotate new calls with "seen before in these samples."
 
 - **Clinical Fusions Table**: A manually updated table containing fusions deemed to be clinically relevant **after** looking at metafusion results. Serves as a record of all clinically relevant calls, used to annotate new calls with "previously deemed to be clinically relevant in these samples."
 
