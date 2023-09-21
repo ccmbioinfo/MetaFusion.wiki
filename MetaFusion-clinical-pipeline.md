@@ -86,6 +86,8 @@ docker pull mapostolides/metafusion:readxl_writexl
 
 ## Database File
 
+The database allows MetaFusion clinical to be customizable for a clinic's own purposes. 
+
 The database **historical_fusions.db** is a database containing 3 tables: **historical_fusions**, **clinical_fusions**, and **false_positives**.
 
 - **Historical Fusion Table**: Updated automatically when MetaFusion is run. A record of all calls made by callers, before filtration. Used to annotate new calls with calls seen before. Can be used to inform curation of the **clinical_fusions**, and **false_positives** tables, allowing for identification of clinically relevant fusions and false positives based on recurrence.
