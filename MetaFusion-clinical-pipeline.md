@@ -4,7 +4,7 @@ MetaFusion.clinical
 # Table of Contents
 1. [Clinical implementation features](#clinical-implementation-features)
 
-## Clinical implementation features
+# Clinical implementation features
 
 The clinical implementation of MetaFusion adds more features and modifies MetaFusion slightly to be more suitable for clinical use. The additional features are as follows:
 
@@ -15,6 +15,66 @@ The clinical implementation of MetaFusion adds more features and modifies MetaFu
 * PFAM functional domains (both retained and removed)
 * Junction sequence (based on harmonized breakpoints)
 * Manual curation of clinically relevant calls, and false positives to allow for continued improvement of the tool
+
+# Running MetaFusion clinical
+
+```
+bash MetaFusion.clinical.sh --outdir $outdir \
+                 --cff $cff  \
+                 --gene_bed $gene_bed \
+                 --annotate_exons \
+                 --fusion_annotator \
+                 --genome_fasta $genome_fasta \
+                 --gene_info $gene_info \
+                 --num_tools=2  \
+                 --per_sample \
+                 --recurrent_bedpe $recurrent_bedpe \
+                 --scripts $fusiontools \
+				 --database $database \
+                 --update_hist \
+                 --ref_dir $ref_dir
+```
+
+Below is an overview of MetaFusion\'s different flags:
+
+**\--outdir** : Output directory for a given dataset. Should have the
+format \"\$runs_dir/sample_name.\$date\"
+
+**\--cff**: CFF file for the dataset
+
+**\--gene_bed**: The MetaFusion-specific annotation file
+
+**\--annotate_exons**:  
+
+**\--fusion_annotator (Optional)** : This flag can be used to turn
+FusionAnnotator on. This should only be done if the required
+\"\~/Metafusion/reference_files/ctat_genome_lib_build_dir\" directory
+exists, and contains the following two files: \"blast_pairs.idx\" and
+\"fusion_annot_lib.idx\".
+
+**\--genome_fasta (Optional)**: Human Genome reference .fasta
+
+**\--gene_info**: NCBI gene info file
+
+**\--num_tools**: Callerfilter N. Value can be set to any integer in the
+range (1, num_callers)
+
+**\--per_sample**: Mergd calls with identical breakpoints are listed on separate lines when they occur in different samples instead of creating a single entry with a comma-separated sample list
+
+**\--recurrent_bedpe**: File containing recurrent breakpoints from
+arriba\'s blacklist file. Used in blocklist step
+
+**\--scripts**: Path to scripts used by MetaFusion
+
+**\--database**: Absolute path to the SQLite database historical_fusions.db
+
+**\--update_hist**: When this flag is used, updates historical_fusions table with current run. Removing this flag allows a run to be annotated with previous calls without adding calls in current run to the historical_fusions table
+
+**\--ref_dir**:
+
+Flags labelled \"Optional\" can be removed and MetaFusion will still
+work. The locations of files are specified in the test data run script
+\"RUN_MetaFusion.Docker.sh\".
 
 # Singularity and Docker images
 
