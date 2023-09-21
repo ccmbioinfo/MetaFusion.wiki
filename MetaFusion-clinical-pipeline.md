@@ -1,6 +1,13 @@
 MetaFusion.clinical
 =================================
 
+# Clinical implementation
+
+The clinical implementation of MetaFusion adds more features and modifies MetaFusion slightly to be more suitable for clinical use. The additional features are as follows:
+
+* clustering by breakpoints and selection of a single breakpoing
+* 
+
 # Singularity and Docker images
 
 Singularity image can be downloaded from the following link:
