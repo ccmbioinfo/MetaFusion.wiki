@@ -68,7 +68,7 @@ arriba\'s blacklist file. Used in blocklist step
 
 **\--database**: Absolute path to the SQLite database historical_fusions.db
 
-**\--update_hist**: When this flag is used, updates historical_fusions table with current run. Removing this flag allows a run to be annotated with previous calls without adding calls in current run to the historical_fusions table
+**\--update_hist (Optional)**: When this flag is used, updates historical_fusions table with current run. Removing this flag allows a run to be annotated with previous calls without adding calls in current run to the historical_fusions table
 
 **\--ref_dir**:
 
