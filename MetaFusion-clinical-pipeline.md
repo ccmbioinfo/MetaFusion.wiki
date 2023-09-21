@@ -1,6 +1,3 @@
-MetaFusion.clinical
-=================================
-
 # Table of Contents
 1. [Clinical implementation features](#clinical-implementation-features)
 
