@@ -1,5 +1,8 @@
 # Table of Contents
 1. [Clinical implementation features](#clinical-implementation-features)
+2. [Running MetaFusion clinical](#running-MetaFusion-clinical)
+2. [Singularity and Docker image](#Singularity-and-Docker-image)
+
 
 # Clinical implementation features
 
