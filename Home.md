@@ -12,7 +12,3 @@ MetaFusion documentation
 -   [FASTQ files for benchmarking data](Benchmarking-dataset-fastq-files)
 -   [Installing without Docker](Installation-without-Docker)
 -   [Downloading files from SRA tutorial](SRA-tutorial)
-
-MetaFusion.clinical
-=======================
--   [MetaFusion.clinical](MetaFusion-clinical-pipeline)
