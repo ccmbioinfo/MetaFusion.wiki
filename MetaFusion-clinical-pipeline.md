@@ -1,7 +1,11 @@
 # Table of Contents
 1. [Clinical implementation features](#clinical-implementation-features)
 2. [Running MetaFusion clinical](#running-MetaFusion-clinical)
-2. [Singularity and Docker image](#Singularity-and-Docker-image)
+3. [Singularity and Docker images](#Singularity-and-Docker-images)
+4. [Database File](#Database-File)
+5. [Viewing database tables](#Viewing-database-tables)
+6. [Updating Database Tables](#Updating-Database-Tables)
+7. [Final Output File column descriptions](#Final-Output-File-column-descriptions)
 
 
 # Clinical implementation features
@@ -87,7 +91,7 @@ Docker image can be downloaded as follows:
 docker pull mapostolides/metafusion:readxl_writexl
 ```
 
-## Database File
+# Database File
 
 The database allows MetaFusion clinical to be customizable for a clinic's own purposes. 
 
@@ -100,9 +104,9 @@ The database **historical_fusions.db** is a database containing 3 tables: **hist
 - **False Positives Table**: A manually curated false positive list. Calls in current run that match based on gene name are removed from MetaFusion's final output. Breakpoints are not considered. 
 
 
-## Viewing false_positives, clinical_fusions, and historical_fusions database tables
+# Viewing database tables
 
-To view the contents of these tables, the following script should be copied to your PWD (working directory) and run:
+To view the contents of the database tables, the following script should be copied to your PWD (working directory) and run:
 
 `~/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
 
@@ -122,9 +126,7 @@ For the clinical_fusions table, the following file will be produced:
 - `clinical_fusions.view.2021-04-22.09:50:34.xlsx`
 
 
-ABC
-
-## Updating False Positives and Clinical Fusions Database Tables
+# Updating Database Tables
 
 In order to improve MetaFusion’s usefulness, the **clinical_fusions** and **false_positives** database tables should be updated as new samples are run. The script to do this needs to be run on HPF and can be found here:
 
@@ -164,12 +166,11 @@ One can then open the above spreadsheets to compare the original and updated tab
 - The rows that are to be removed by deleting the entire row, and not just the text within that row. There should be no blank rows between calls.
 
 
-## Final Output File
+# Final Output File column descriptions
 
-- The final MetaFusion.clinical output file is:
-  - `final.n2.cluster.xlsx`
+The final MetaFusion.clinical output file is `final.n2.cluster.xlsx`
 
-## MetaFusion.clinical output file column descriptions
+Column descriptions are as follows:   
 
 
 **gene1** Head gene.
@@ -246,7 +247,4 @@ callers)
 
 **fusion_IDs** Comma-separated list of unique fusion identifiers which
 correspond to separate calls in the annotated CFF file
-
-
-
 
