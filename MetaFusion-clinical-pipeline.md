@@ -128,11 +128,11 @@ For the clinical_fusions table, the following file will be produced:
 
 # Updating Database Tables
 
-In order to improve MetaFusion’s usefulness, the **clinical_fusions** and **false_positives** database tables should be updated as new samples are run. The script to do this needs to be run on HPF and can be found here:
+In order to improve MetaFusion’s usefulness, the **clinical_fusions** and **false_positives** database tables should be updated as new samples are run. The script to do this can be found here:
 
-`~/MetaFusion.clinical/scripts/RUN_update_fusion_database_tables.sh`
+https://github.com/ccmbioinfo/MetaFusion-Clinical/blob/master/scripts/RUN_update_fusion_database_tables.sh
 
-A copy of this script should be made in your own directory so you can write to it. This script takes 4 arguments, which are specified inside the file:
+This script takes 4 arguments, which are specified inside the file:
 
 ```
 # Absolute path to database
